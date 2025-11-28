@@ -1,9 +1,11 @@
 # 💫 About Me:
-🌱 Recent IT graduate with strong foundational knowledge in Spring Boot and React, demonstrated through personal full-stack projects.<br>🤝 Seeking a Web Developer position to apply my skills in backend API development and frontend interface building.<br>⚡ Eager to contribute to a collaborative team and grow into a proficient full-stack developer.
 
+I am a passionate **Web Developer** based in Ho Chi Minh City, Vietnam. I graduated from **HCMUTE** in 2025 and specialize in building scalable backend systems and responsive frontend interfaces.
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/thanhtrancoder) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:thanhtrancoder@gmail.com) 
+- 🔭 I’m currently working on full-stack projects using **Spring Boot** and **React**.
+- 🌱 I’m currently learning deeper about **DevOps** (Docker, Nginx) and System Design.
+- 👯 I’m looking to collaborate on open-source web applications.
+- 💬 Ask me about **Java, Spring Boot, MySQL, and ReactJS**.
 
 # 💻 Tech Stack:
 
